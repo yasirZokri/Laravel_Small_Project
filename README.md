@@ -1,17 +1,14 @@
-# Laravel CRUD Application
+# Laravel To-Do Application
 
-A simple CRUD application built with Laravel to demonstrate basic web application development.
+A simple To-Do application built with Laravel that allows users to manage daily tasks.
 
-The system allows users to create, read, update, and delete records using Laravel MVC architecture.
+The application demonstrates basic CRUD operations and Laravel fundamentals.
 
 ## Features
 
-- Create records
-- Edit records
-- Delete records
-- Form validation
-- Database integration
-
+- Add new tasks
+- Edit tasks
+  
 ## Technologies
 
 - Laravel
@@ -21,10 +18,15 @@ The system allows users to create, read, update, and delete records using Larave
 
 ## Purpose
 
-This project was created to practice Laravel fundamentals including:
+This project was created to practice Laravel basics such as:
 
-- MVC architecture
 - Routing
 - Controllers
 - Database migrations
 - Eloquent ORM
+
+## Future Improvements
+
+- User authentication
+- Task categories
+- Due dates
